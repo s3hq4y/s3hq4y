@@ -6,7 +6,7 @@
 <text x="32" y="38" font-size="11" font-weight="700" fill="#ff4655" letter-spacing="1.8">CHRISTINA! / PROFILE</text>
 <text x="32" y="78" font-size="34" font-weight="700" fill="#f2f0f0">Statistics</text>
 <text x="928" y="42" font-size="11" font-weight="700" fill="#a09a9f" text-anchor="end" letter-spacing="0.5">Christina!</text>
-<text x="928" y="64" font-size="10" font-weight="400" fill="#a09a9f" text-anchor="end">UPDATED 2026-12-07</text>
+<text x="928" y="64" font-size="10" font-weight="400" fill="#a09a9f" text-anchor="end">UPDATED 2026-12-08</text>
 <line x1="32" y1="98" x2="928" y2="98" stroke="#f2f0f0" stroke-width="2"/>
 <text x="32" y="131" font-size="9" font-weight="700" fill="#a09a9f" letter-spacing="0.5">01 / COMMITS</text>
 <text x="32" y="160" font-size="22" font-weight="700" fill="#ff4655">1,576</text>
@@ -53,6 +53,6 @@
 <text x="654" y="289" font-size="11" font-weight="600" fill="#f2f0f0">C#</text>
 <text x="928" y="289" font-size="10" font-weight="400" fill="#a09a9f" text-anchor="end">2.9%</text>
 <line x1="32" y1="308" x2="928" y2="308" stroke="#f2f0f0"/>
-<text x="32" y="320" font-size="9" font-weight="700" fill="#a09a9f">CURRENT STREAK  1 DAYS  /  Dec 6 – Dec 6, 2026</text>
+<text x="32" y="320" font-size="9" font-weight="700" fill="#a09a9f">CURRENT STREAK  0 DAYS  /  —</text>
 <text x="928" y="320" font-size="9" font-weight="700" fill="#a09a9f" text-anchor="end">LONGEST  24 DAYS  /  Oct 18 – Nov 10, 2026</text>
 </g></svg>
